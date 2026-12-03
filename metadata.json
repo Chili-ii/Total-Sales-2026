@@ -1,0 +1,8 @@
+{
+  "name": "สรุปยอดขายและยอดค้าง — บริษัท สยามฟีดแอนด์ฟู้ด จำกัด",
+  "description": "ระบบแดชบอร์ดยอดขายและยอดค้างเรียลไทม์ ติดตามสถานะบิล INV. ออกใบเสร็จ ส่งออก Excel/CSV และสำรองข้อมูลคลาวด์สำหรับ บริษัท สยามฟีดแอนด์ฟู้ด จำกัด (ไก่นำโชค)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8A4B5C;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #FFD9E0;
+  --color-on-primary-container: #531F2E;
+  --color-secondary: #27695A;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #AEF0DC;
+  --color-on-secondary-container: #00382D;
+  --color-tertiary: #6F5D24;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #FAE09B;
+  --color-on-tertiary-container: #3C2F00;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-background: #FEF8FA;
+  --color-on-background: #1D1B1D;
+  --color-surface: #FEF8FA;
+  --color-surface-dim: #DED9DB;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8F2F4;
+  --color-surface-container: #F2ECEE;
+  --color-surface-container-high: #ECE7E9;
+  --color-surface-container-highest: #E7E1E3;
+  --color-on-surface: #1D1B1D;
+  --color-surface-variant: #F3DDE0;
+  --color-on-surface-variant: #524346;
+  --color-outline: #847376;
+  --color-outline-variant: #D6C1C5;
+  --color-inverse-surface: #323031;
+  --color-inverse-on-surface: #F5EFF1;
+  --color-inverse-primary: #FFB1C3;
+
+  --font-display: "Mitr", sans-serif;
+  --font-headline: "Mitr", sans-serif;
+  --font-title: "Mitr", sans-serif;
+  --font-body: "Prompt", sans-serif;
+  --font-label: "Prompt", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 24px;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+  .text-headline-lg {
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+    font-weight: 500;
+  }
+  .text-headline-md {
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 500;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 500;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.3px;
+    font-weight: 500;
+  }
+  .text-mono-md {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.pastel-bg {
+  background-color: #FEF8FA;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 217, 224, 0.48) 0%, transparent 32%),
+    radial-gradient(circle at 88% 12%, rgba(174, 240, 220, 0.42) 0%, transparent 30%),
+    radial-gradient(circle at 75% 82%, rgba(250, 224, 155, 0.36) 0%, transparent 34%),
+    radial-gradient(#F3DDE0 1.25px, transparent 1.25px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F2F4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #F4A6B8 0%, #AEF0DC 100%);
+  border-radius: 9999px;
+  border: 2px solid #F8F2F4;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #E296A8 0%, #92D3C0 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
